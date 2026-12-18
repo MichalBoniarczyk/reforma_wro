@@ -23,23 +23,23 @@ const SectionFirst = () => {
         </RevealOnScroll>
 
         <RevealOnScroll delay={80}>
-          <hr className="border-zinc-300 my-4 w-[80%] mx-auto" />
+          <hr className="border-zinc-300 my-4 w-full md:w-[80%] mx-auto" />
         </RevealOnScroll>
 
         <RevealOnScroll delay={160}>
-          <p className="py-2 w-[80%] mx-auto text-center leading-relaxed tracking-wide text-white">
+          <p className="py-2 w-full md:w-[80%] mx-auto text-left md:text-center leading-relaxed tracking-wide text-white">
             {t('description')}
           </p>
         </RevealOnScroll>
 
         <RevealOnScroll delay={240}>
-          <p className="py-4 w-[80%] mx-auto text-center leading-relaxed tracking-wide text-white">
+          <p className="py-4 w-full md:w-[80%] mx-auto text-left md:text-center leading-relaxed tracking-wide text-white">
             {t('description2')}
           </p>
         </RevealOnScroll>
 
         <RevealOnScroll delay={320}>
-          <p className="py-4 w-[80%] mx-auto text-center leading-relaxed tracking-wide md:text-lg font-semibold text-white">
+          <p className="py-4 w-full md:w-[80%] mx-auto text-left md:text-center leading-relaxed tracking-wide md:text-lg font-semibold text-white">
             {t('description3')}
           </p>
         </RevealOnScroll>

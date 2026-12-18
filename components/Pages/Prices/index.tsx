@@ -9,6 +9,7 @@ import clsx from "clsx";
 import PricesSchema from "./Schema";
 import BookButton from "@/components/UI/Button/Book";
 import { RESERVATION_PATH } from "@/utils/consts/paths";
+import BookContainer from "@/components/Features/BookContainer";
 
 const PricesPage = () => {
     const t = useTranslations('pricesPage');
@@ -74,10 +75,10 @@ const PricesPage = () => {
         <>
             <PricesSchema title={t('title')} description={t('description')} />
             <HeaderBannerPage title={t('title')} imagePath="/images/img-11.webp" />
-            <div className="bg-green-50">
-                <section className="py-4 md:py-12 w-full md:w-[80%] mx-auto px-8 md:px-0">
-                    <section className="mb-10">
-                        <p className="text-black text-md md:text-sm font-news leading-relaxed">
+            <section className="py-4 md:py-12 w-full px-6 md:px-12 bg-green-50">
+                <section className="md:w-[90%] mx-auto">
+                    <section className="mb-6 md:mb-10">
+                        <p className="text-black text-md md:text-lg font-news leading-relaxed">
                             {t('description')}
                         </p>
                     </section>
@@ -104,11 +105,9 @@ const PricesPage = () => {
                         </table>
                     </div>                
                 </section>
-            </div>
-            <div className="py-6 md:pt-18 md:pb-22 flex items-center justify-center bg-green-100">
-                <BookButton urlBook={RESERVATION_PATH} />
-            </div>            
-            <section className="w-full px-8 md:px-0 py-6 md:py-12 bg-white-100">
+            </section>
+            <BookContainer />           
+            <section className="w-full px-4 md:px-0 py-6 md:py-12 bg-white-100">
                 <div className="md:w-[80%] md:mx-auto">
                     <QandA />
                 </div>

@@ -40,7 +40,7 @@ const LinkHome: React.FC<Props> = ({
 
     return (
         <div className={clsx("w-full flex justify-center items-center", wrapperStyle)}>
-            <Link href={href} target={isBlank} aria-label={arialLabel} className={clsx('px-8 py-3 rounded-xl text-xl font-semibold transition duration-600 ease-in-out uppercase flex items-center justify-center gap-2 tracking-wide', style)}>
+            <Link href={href} target={isBlank} aria-label={arialLabel} className={clsx('px-6 py-3 rounded-xl text-md md:text-lg font-semibold transition duration-600 ease-in-out uppercase flex items-center justify-center gap-2 tracking-wide', style)}>
                 {children}
             </Link>
         </div>

@@ -98,38 +98,40 @@ const OfferPage = () => {
         <>
             <OfferSchema title={t('title')} description={t('description')} />
             <HeaderBannerPage title={t('title')} imagePath="/images/img-10.webp" />
-            <section className="pt-12 md:pt-12 w-full px-4 md:px-12 bg-green-50">
-                <section className="mb-10">
-                    <p className="text-black text-md md:text-lg font-news leading-relaxed">
-                        {t('description')}
-                    </p>
-                </section>
-                <section className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    {
-                        data.map((item, index) => (
-                            <article key={index} className="relative h-[280px] md:h-[400px] group">
-                                <Image src={item.imageSrc} alt={item.title} layout="fill" className="absolute inset-0 w-full h-full object-cover z-0" />
-                                <div className="absolute inset-0 bg-black/80 dark:bg-black/70 z-1  transition  duration-300"></div>
-                                <div className="absolute z-10 text-center max-w-4xl mx-auto px-4 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full">
-                                    <div className="opacity-100 transition-opacity duration-200">
-                                        <h2 className="text-2xl md:text-4xl font-bold text-white">
-                                            {item.title}
-                                        </h2>
-                                        <hr className="border-white/50 my-3 w-1/2 mx-auto opacity-100 transition-opacity duration-600" />
-                                        <LinkHome href={`${OFFER_PATH}${item.slug}`} type={LinksStyleType.green} wrapperStyle="mt-4">
-                                            zobacz więcej
-                                        </LinkHome>
+            <section className="py-4 md:py-12 w-full px-6 md:px-12 bg-green-50">
+                <section className="md:w-[90%] mx-auto">
+                    <section className="mb-10">
+                        <p className="text-black text-md md:text-lg font-news leading-relaxed">
+                            {t('description')}
+                        </p>
+                    </section>
+                    <section className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        {
+                            data.map((item, index) => (
+                                <article key={index} className="relative h-[280px] md:h-[400px] group">
+                                    <Image src={item.imageSrc} alt={item.title} layout="fill" className="absolute inset-0 w-full h-full object-cover z-0" />
+                                    <div className="absolute inset-0 bg-black/60 z-1 transition duration-300"></div>
+                                    <div className="absolute z-10 text-center max-w-4xl mx-auto px-4 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full">
+                                        <div className="opacity-100 transition-opacity duration-200">
+                                            <h2 className="text-2xl md:text-4xl font-bold text-white">
+                                                {item.title}
+                                            </h2>
+                                            <hr className="border-white/50 my-2 w-1/2 mx-auto opacity-100 transition-opacity duration-600" />
+                                            <LinkHome href={`${OFFER_PATH}${item.slug}`} type={LinksStyleType.green} wrapperStyle="mt-4">
+                                                zobacz więcej
+                                            </LinkHome>
+                                        </div>
                                     </div>
-                                </div>
-                            </article>
-                        ))
-                    }
+                                </article>
+                            ))
+                        }
+                    </section>
                 </section>
             </section>
             <div className="py-6 md:pt-18 md:pb-22 flex items-center justify-center bg-green-100">
                 <BookButton urlBook={RESERVATION_PATH} />
             </div>     
-            <section className="w-full px-8 md:px-0 py-6 md:py-12 bg-white-100">
+            <section className="w-full px-4 md:px-0 py-6 md:py-12 bg-white-100">
                 <div className="md:w-[80%] md:mx-auto">
                     <QandA />
                 </div>

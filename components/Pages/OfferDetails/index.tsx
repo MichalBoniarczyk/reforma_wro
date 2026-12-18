@@ -103,11 +103,12 @@ const OfferDetailsPage = ({category}: Props) => {
     return (
         <>
             <OfferSchema title={data.title} description={data.description} />
-            <div className="bg-green-50">
-                <HeaderBannerPage title={data.title} imagePath={data.imageSrc} />
-                <Breadcrumb />
-                <section className="py-4 md:py-12 w-full md:w-[80%] mx-auto px-8 md:px-0">
-                    <h2 className="text-xl md:text-2xl font-semibold mb-4 text-black">{data.aboutTitle}</h2>
+            <HeaderBannerPage title={data.title} imagePath={data.imageSrc} />
+            <Breadcrumb />
+            <section className="py-4 md:py-12 w-full px-4 md:px-12 bg-green-50">
+                <section className="md:w-[90%] mx-auto">                
+                <section className="py-4 md:py-12 w-full md:w-[90%] mx-auto px-4 md:px-0">
+                    <h2 className="text-2xl font-semibold mb-4 text-black">{data.aboutTitle}</h2>
                     <p className="text-black">{data.description}</p>
                     <h2 className="text-xl md:text-2xl font-semibold mt-8 mb-4 text-black">{data.forWHoTitle}</h2>
                     <ul className="list-disc list-inside space-y-2 text-black">
@@ -120,12 +121,13 @@ const OfferDetailsPage = ({category}: Props) => {
                 <div className="py-6 md:pt-18 md:pb-22 flex items-center justify-center bg-green-100">
                     <BookButton urlBook={RESERVATION_PATH} />
                 </div>     
-            <section className="w-full px-8 md:px-0 py-6 md:py-12 bg-white-100">
+            <section className="w-full px-4 md:px-0 py-6 md:py-12 bg-white-100">
                 <div className="md:w-[80%] md:mx-auto">
                         <QandA />
                     </div>
                 </section>
-            </div>
+                </section>
+            </section>
         </>
     )
 }

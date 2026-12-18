@@ -25,7 +25,7 @@ const HomePageOffer = () => {
         <section className="grid grid-cols-1 md:grid-cols-3 gap-2">
             {
                 data.map((item, index) => (
-                    <div key={index} className="py-4 bg-white text-center p-2 relative h-[220px]">
+                    <div key={index} className="py-4 bg-white text-center px-0 md:px-2 relative h-[220px]">
                         <Content title={item.title} />
                         <div className="absolute inset-0 bg-black/40 z-1"></div>
                         <Image src={`/images/${item.image}`} alt={item.title} layout="fill" objectFit="cover" className="absolute inset-0 w-full h-full object-cover z-0" />

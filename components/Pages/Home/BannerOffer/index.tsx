@@ -7,7 +7,7 @@ import Image from "next/image";
 const BannerOfferHomePage = () => {
 
     return (
-    <div className="relative h-[50vh] flex-center flex-col overflow-hidden">
+    <div className="relative h-[50vh] flex-center flex-col overflow-hidden py-4">
         <Image src="/images/img-12.webp" alt="Masaż Wrocław" layout="fill" objectFit="cover" className="absolute inset-0 w-full h-full object-cover z-0" />
         <div className="absolute inset-0 bg-black/50 dark:bg-black/60 z-1"></div>
         <BannerContent title="Masaż we Wrocławiu" subtitle="Masaż we Wrocławiu to doskonały sposób na relaks, redukcję napięcia i poprawę samopoczucia. Oferuje profesjonalne masaże odprężające, sportowe i regeneracyjne." />
