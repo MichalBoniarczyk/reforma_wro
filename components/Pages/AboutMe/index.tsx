@@ -14,7 +14,7 @@ const AboutMePage = () => {
         <>
             <AboutMeSchema title={t('title')} description={t('description1')} />
             <HeaderBannerPage title={t('title')} imagePath="/images/img-3.webp" />
-            <section className="py-12 md:py-20 px-8 md:px-12 w-full mx-auto bg-green-50 grid grid-cols-[40%_60%] gap-4 items-center">
+            <section className="py-12 md:py-20 px-8 md:px-12 w-full mx-auto bg-green-50 grid grid-cols-1 md:grid-cols-[40%_60%] gap-4 items-center">
                 <div className="flex flex-col gap-2">
                     <Image src="/images/img-2.webp" alt="Masażysta Wrocław" width={620} height={820} className="" />
                     <Image src="/images/img-7.webp" alt="Masażysta Wrocław" width={620} height={820} className="" />

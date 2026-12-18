@@ -17,7 +17,7 @@ const SectionFirst = () => {
     <section className="py-8 px-4 md:px-8 lg:px-12 bg-green-50 border-b border-green-800">
       <div className="bg-green-800 py-12 px-8 rounded-2xl">
         <RevealOnScroll delay={0}>
-          <h2 className="text-center text-2xl md:text-5xl font-bold mb-3 md:mb-5">
+          <h2 className="text-center text-2xl md:text-5xl font-bold mb-3 md:mb-5 text-white">
             {t('title')}
           </h2>
         </RevealOnScroll>
@@ -27,19 +27,19 @@ const SectionFirst = () => {
         </RevealOnScroll>
 
         <RevealOnScroll delay={160}>
-          <p className="py-2 w-[80%] mx-auto text-center leading-relaxed tracking-wide">
+          <p className="py-2 w-[80%] mx-auto text-center leading-relaxed tracking-wide text-white">
             {t('description')}
           </p>
         </RevealOnScroll>
 
         <RevealOnScroll delay={240}>
-          <p className="py-4 w-[80%] mx-auto text-center leading-relaxed tracking-wide">
+          <p className="py-4 w-[80%] mx-auto text-center leading-relaxed tracking-wide text-white">
             {t('description2')}
           </p>
         </RevealOnScroll>
 
         <RevealOnScroll delay={320}>
-          <p className="py-4 w-[80%] mx-auto text-center leading-relaxed tracking-wide md:text-lg font-semibold">
+          <p className="py-4 w-[80%] mx-auto text-center leading-relaxed tracking-wide md:text-lg font-semibold text-white">
             {t('description3')}
           </p>
         </RevealOnScroll>

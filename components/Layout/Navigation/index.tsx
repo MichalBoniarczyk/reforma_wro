@@ -17,7 +17,7 @@ export default function Navigation({ isSticky }: Props) {
     const isHomePage = pathname === HOME_PATH;
      
     return (
-        <nav className="flex space-x-6 mx-auto md:mr-8 md:ml-auto">
+        <nav className="hidden md:flex space-x-6 mx-auto md:mr-8 md:ml-auto">
             {navigationItems.map((item) => {
                 const isActive = pathname === item.href;
 

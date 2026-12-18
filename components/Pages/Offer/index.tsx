@@ -98,7 +98,7 @@ const OfferPage = () => {
         <>
             <OfferSchema title={t('title')} description={t('description')} />
             <HeaderBannerPage title={t('title')} imagePath="/images/img-10.webp" />
-            <section className="pt-12 md:pt-12 w-full px-8 md:px-12 bg-green-50">
+            <section className="pt-12 md:pt-12 w-full px-4 md:px-12 bg-green-50">
                 <section className="mb-10">
                     <p className="text-black text-md md:text-lg font-news leading-relaxed">
                         {t('description')}
