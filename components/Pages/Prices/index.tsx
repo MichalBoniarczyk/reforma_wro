@@ -85,19 +85,19 @@ const PricesPage = () => {
                         <table className="w-full border-collapse text-left">
                             <thead className="text-white bg-black">
                                 <tr>
-                                    <th className="px-4 py-6 text-sm">{t('table.service')}</th>
-                                    <th className="px-4 py-6 text-sm">{PricesTime.sixty} {PricesCurrency.time}</th>
-                                    <th className="px-4 py-6 text-sm">{PricesTime.ninety} {PricesCurrency.time}</th>
-                                    <th className="px-4 py-6 text-sm">{PricesTime.oneTwenty} {PricesCurrency.time}</th>
+                                    <th className="px-4 py-6 text-md">{t('table.service')}</th>
+                                    <th className="px-4 py-6 text-md">{PricesTime.sixty} {PricesCurrency.time}</th>
+                                    <th className="px-4 py-6 text-md">{PricesTime.ninety} {PricesCurrency.time}</th>
+                                    <th className="px-4 py-6 text-md">{PricesTime.oneTwenty} {PricesCurrency.time}</th>
                                 </tr>
                             </thead>
                             <tbody>
                                 {data.map((item, index) => (
                                     <tr key={item.title} className={clsx('border-y border-neutral-200 dark:border-black-400 text-black', index % 2 === 0 ? '' : '')}>
-                                        <td className="px-4 py-8"><strong>{item.title}</strong></td>
-                                        <td className="px-4 py-8 text-sm">{item.prices.price1} {item.currency}</td>
-                                        <td className="px-4 py-8 text-sm">{item.prices.price2} {item.currency}</td>
-                                        <td className="px-4 py-8 text-sm">{item.prices.price3} {item.currency}</td>
+                                        <td className="px-4 py-8"><span className="font-bold">{item.title}</span></td>
+                                        <td className="px-4 py-8 text-md">{item.prices.price1} {item.currency}</td>
+                                        <td className="px-4 py-8 text-md">{item.prices.price2} {item.currency}</td>
+                                        <td className="px-4 py-8 text-md">{item.prices.price3} {item.currency}</td>
                                     </tr>
                                 ))}         
                             </tbody>
@@ -108,7 +108,7 @@ const PricesPage = () => {
             <div className="py-6 md:pt-18 md:pb-22 flex items-center justify-center bg-green-100">
                 <BookButton urlBook={RESERVATION_PATH} />
             </div>            
-            <section className="w-full px-8 md:px-0 py-6 md:py-12 bg-gray-100 dark:bg-neutral-900">
+            <section className="w-full px-8 md:px-0 py-6 md:py-12 bg-white-100">
                 <div className="md:w-[80%] md:mx-auto">
                     <QandA />
                 </div>

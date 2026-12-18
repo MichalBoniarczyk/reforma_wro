@@ -20,7 +20,7 @@ const NavigationMobile = () => {
     return (
         <nav 
             className={clsx(
-                "fixed top-0 left-0 w-[80%] h-[100vh] bg-white dark:bg-black z-mobile-navigation transition-transform duration-300 ease-in-out",
+                "fixed top-0 left-0 w-[80%] h-[100vh] bg-white z-mobile-navigation transition-transform duration-300 ease-in-out",
                 {
                     "translate-x-0": isNavigationOpen,
                     "-translate-x-full": !isNavigationOpen

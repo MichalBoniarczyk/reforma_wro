@@ -4,16 +4,15 @@ import Image from "next/image";
 
 const BookContainer = () => {
     return (
-            <div className="h-[30vh] flex items-center justify-center relative my-24">
-                <div className="absolute inset-0 bg-black/60 z-1"></div>
+            <div className="flex items-center border-y-20 border-y-green-900">
                 <Image
                     src="/images/img-3.webp"
                     alt="Masażysta Wrocław"
-                    fill
-                    objectFit="cover"
+                    width={600}
+                    height={220}
                     className=""
-                />
-                <div className="absolute z-10">
+                /> 
+                <div className="mx-auto">
                     <BookButton urlBook={RESERVATION_PATH} />
                 </div>
             </div>   

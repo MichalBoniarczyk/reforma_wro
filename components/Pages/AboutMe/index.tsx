@@ -19,7 +19,7 @@ const AboutMePage = () => {
                     <Image src="/images/img-2.webp" alt="Masażysta Wrocław" width={620} height={820} className="" />
                     <Image src="/images/img-7.webp" alt="Masażysta Wrocław" width={620} height={820} className="" />
                 </div>
-                <article>
+                <article className="px-4 md:px-8">
                     <h2 className="font-semibold text-4xl text-black">{t('subtitle')}</h2>
                     <p className="py-4 text-black text-md md:text-lg font-news leading-relaxed">
                         {t('description1')}

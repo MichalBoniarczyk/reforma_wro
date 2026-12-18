@@ -22,7 +22,7 @@ const NavigationMobileHeader = () => {
     }
 
     return (
-        <div className="px-4 py-4 flex items-center border-b border-white-primary dark:border-stone-800 bg-black">
+        <div className="px-4 py-4 flex items-center border-b border-white-primary bg-green-900">
            <Logo />
             <button className="ml-auto mr-2"
                     aria-label={t('closeMenu')}

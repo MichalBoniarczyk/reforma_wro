@@ -40,7 +40,7 @@ const HeaderMobile = () => {
     return (
         <>
             <HeaderMobileContext.Provider value={valueContext}>
-                <header className="flex md:hidden w-full h-[70px] sticky top-0 left-0 z-mobile-header  bg-black items-center px-4 shadow-md">
+                <header className="flex md:hidden w-full h-[70px] sticky top-0 left-0 z-mobile-header  bg-green-900 border-b border-b-green-800 shadow-2xl items-center px-4">
                     <Logo />
                     <button className="ml-auto mr-4 text-white" aria-label={navButtonLabel} onClick={handlerOpenNavigation}>
                         <FontAwesomeIcon icon={faNavicon} />

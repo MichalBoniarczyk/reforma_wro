@@ -32,8 +32,8 @@ const ContactPage = () => {
                     </article>
                 </section>
             </div>
-            <section className="w-full md:mx-auto px-8 md:px-0 py-6 md:py-12 pt-0 bg-gray-100 dark:bg-neutral-900">
-                <div className="w-[80%] mx-auto">
+            <section className="w-full px-8 md:px-0 py-6 md:py-12 bg-white-100">
+                <div className="md:w-[80%] md:mx-auto">
                      <QandA />
                 </div>
             </section>

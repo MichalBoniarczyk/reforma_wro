@@ -129,7 +129,7 @@ const OfferPage = () => {
             <div className="py-6 md:pt-18 md:pb-22 flex items-center justify-center bg-green-100">
                 <BookButton urlBook={RESERVATION_PATH} />
             </div>     
-            <section className="w-full md:mx-auto px-8 md:px-0 py-6 md:py-12 pt-0 bg-gray-100 dark:bg-neutral-900">
+            <section className="w-full px-8 md:px-0 py-6 md:py-12 bg-white-100">
                 <div className="md:w-[80%] md:mx-auto">
                     <QandA />
                 </div>

@@ -21,13 +21,13 @@ const Dropdown = ({childrenTitle, childrenBody, isDefaultOpened = false}: Props)
     return (
         <>
             <div className={clsx("cursor-pointer p-3 flex items-center rounded-lg transition duration-600 border border-gray-200 dark:border-neutral-900", {
-                "bg-gray-200 dark:bg-neutral-800 text-black-primary dark:text-white-primary": isOpen,
-                "bg-white dark:bg-neutral-950 hover:bg-white-tertiary dark:hover:bg-black-tertiary text-black-primary dark:text-white-primary": !isOpen,
+                "bg-green-800 text-white-primary": isOpen,
+                "bg-green-950 dark:hover:bg-black-tertiary text-white-primary": !isOpen,
             })} onClick={toggleDropdown}>
                 <div>
                     {childrenTitle}
                 </div>
-                <FontAwesomeIcon icon={faChevronDown} className={clsx("ml-auto mr-4 transition duration-500", {"rotate-180": isOpen})} />
+                <FontAwesomeIcon icon={faChevronDown} className={clsx("ml-auto mr-4 transition duration-500 text-white", {"rotate-180": isOpen})} />
             </div>
             {isOpen && (
                 <section>

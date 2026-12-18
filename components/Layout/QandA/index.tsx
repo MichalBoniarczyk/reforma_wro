@@ -34,7 +34,8 @@ const QandA = () => {
 
     return (
         <>
-            <h3 className="py-4 text-lg md:text-xl text-center mb-2 uppercase font-weight-bold">{t('title')}</h3>
+            <h3 className="py-4 text-lg md:text-3xl text-center mb-2 uppercase font-bold">{t('title')}</h3>
+            <hr className="border-t border-gray-300 mb-4 md:mb-8 mt-0" />
             <section className="w-full flex flex-col gap-2">
                 {
                     data.map((item) => (
@@ -42,10 +43,10 @@ const QandA = () => {
                             key={item.question}
                             isDefaultOpened={item.isDefaultOpened}
                             childrenTitle={
-                                <h3 className="text-lg font-semibold py-2">{item.question}</h3>
+                                <h5 className="text-sm font-semibold py-2 text-white">{item.question}</h5>
                             }
                             childrenBody={
-                                <p className="text-sm p-4">
+                                <p className="p-4">
                                     {item.answer}
                                 </p>
                             }
