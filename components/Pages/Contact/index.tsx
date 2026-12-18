@@ -32,7 +32,7 @@ const ContactPage = () => {
                     </article>
                 </section>
             </section>
-            <section className="w-full px-8 md:px-0 py-6 md:py-12 bg-white-100">
+            <section className="w-full px-4 md:px-0 py-6 md:py-12 bg-white-100">
                 <div className="md:w-[80%] md:mx-auto">
                      <QandA />
                 </div>

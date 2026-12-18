@@ -20,7 +20,7 @@ const NavigationMobile = () => {
     return (
         <nav 
             className={clsx(
-                "fixed top-0 left-0 w-[80%] h-[100vh] bg-white z-mobile-navigation transition-transform duration-300 ease-in-out",
+                "fixed top-0 left-0 w-[98%] h-[100vh] bg-white z-mobile-navigation transition-transform duration-300 ease-in-out",
                 {
                     "translate-x-0": isNavigationOpen,
                     "-translate-x-full": !isNavigationOpen
@@ -28,7 +28,7 @@ const NavigationMobile = () => {
             )}
         >
             <NavigationMobileHeader />
-            <section className="flex flex-col gap-2 px-2 space-y-1 mt-4">
+            <section className="flex flex-col gap-2 mt-4">
                 {navigationItems.map((item) => {
                     const isActive = pathname === item.href || pathname.startsWith(`${item.href}/`);
                     return (
@@ -41,7 +41,7 @@ const NavigationMobile = () => {
                             })}
                             onClick={handlerCloseNavigation}
                         >
-                            <FontAwesomeIcon icon={faAngleDoubleRight} className={clsx("text-black-tertiary w-3 h-3 mr-1")} />
+                            <FontAwesomeIcon icon={faAngleDoubleRight} className={clsx("text-black-tertiary text-xs mr-1")} />
                             {t(item.key)}
                         </Link>
                     );

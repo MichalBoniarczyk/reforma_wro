@@ -22,13 +22,13 @@ const NavigationMobileHeader = () => {
     }
 
     return (
-        <div className="px-4 py-4 flex items-center border-b border-white-primary bg-green-900">
+        <div className="px-4 py-2 flex items-center bg-green-900">
            <Logo />
-            <button className="ml-auto mr-2"
+            <button className="ml-auto"
                     aria-label={t('closeMenu')}
                     onKeyDown={onKeyDownClose} 
                     onClick={onClickClose}>
-                <FontAwesomeIcon icon={faClose} className="text-xl text-white" />
+                <FontAwesomeIcon icon={faClose} className="text-2xl text-white" />
             </button>
         </div>
     )
