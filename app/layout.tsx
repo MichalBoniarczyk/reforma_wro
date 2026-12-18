@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Nunito_Sans, Cormorant_Garamond, Montserrat } from "next/font/google";
+import { Geist, Geist_Mono, Nunito, Cormorant_Garamond, Montserrat } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/Layout/Footer";
 import Headers from "@/components/Layout/Headers";
@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 
 const heading = Cormorant_Garamond({ variable: "--font-heading", subsets: ["latin", "latin-ext"], weight: ["500", "600"] });
 const accent  = Montserrat({ variable: "--font-accent", subsets: ["latin", "latin-ext"], weight: ["500", "600"] });
-const body    = Nunito_Sans({ variable: "--font-body", subsets: ["latin", "latin-ext"], weight: ["400", "600"] });
+const body    = Nunito({ variable: "--font-body", subsets: ["latin", "latin-ext"], weight: ["400", "600"] });
 
 export default function RootLayout({
   children,
