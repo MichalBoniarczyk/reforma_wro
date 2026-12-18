@@ -7,7 +7,7 @@ type Props = {
 const BookButton = ({ urlBook = '' }: Props) => {
 
     return (
-        <Link href={urlBook} target="_blank" className="mt-8 mx-auto bg-cyan-600 text-white px-6 py-3 rounded-full hover:bg-gray-800 transition w-fit" aria-label="Umów się na sesję">
+        <Link href={urlBook} target="_blank" className="mt-8 mx-auto bg-green-800 text-white text-2xl px-12 py-4 rounded-full hover:bg-green-900 transition duration-700 w-fit font-bold uppercase tracking-wider" aria-label="Umów się na sesję">
             Umów się na sesję
         </Link>
     )

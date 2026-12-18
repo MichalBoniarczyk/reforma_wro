@@ -17,8 +17,8 @@ const HeaderDesktop = () => {
     
     return (
         <header className={
-            clsx("hidden sticky md:flex top-0 left-0 w-full py-3 px-4 z-header items-center h-20 bg-black border-b border-neutral-800" , {
-
+            clsx("fixed md:flex top-0 left-0 w-full py-4 px-4 z-header items-center h-20" , {
+                "bg-green-900 border-b border-b-green-800 shadow-2xl": isSticky && !isHomePage || isSticky
             })
         }>
             <div className="flex items-center">

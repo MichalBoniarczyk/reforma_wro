@@ -59,21 +59,20 @@ const data = [
 const Opinions = () => {
 
     return (
-        <section className="py-4 md:py-20 px-4 md:px-0 bg-gray-200 dark:bg-neutral-900">
+        <section className="py-4 md:py-20 px-4 md:px-0 bg-green-50">
             <div className="mx-auto md:w-[80%]">
-                <h3 className="text-3xl font-bold">Opinie</h3>
-                <p className="mt-1 mb-4 text-xs">Sprawdź, co mówią o mnie klienci</p>
-                <SliderContainer sliderContainerClasses="flex justify-start items-start w-full lg:w-full overflow-x-scroll hide-scrollbar snap-x snap-start gap-4 mx-auto">
+                <h3 className="text-2xl md:text-5xl font-semibold mb-2 md:mb-4 text-green-900">Opinie</h3>
+                <SliderContainer sliderContainerClasses="flex justify-start items-start w-full lg:w-full overflow-x-scroll hide-scrollbar snap-x snap-start gap-4 mx-auto py-2 md:pb-12">
                     {
                         data.map((item, index) => (
-                            <div key={item.slug} className={clsx("border border-gray-300 dark:border-gray-950 rounded-lg overflow-hidden shadow hover:shadow-lg transition-shadow duration-300 shrink-0 w-full md:w-100 p-8 h-75 bg-white dark:bg-black flex flex-col", {
+                            <div key={item.slug} className={clsx("rounded-lg shadow-lg shrink-0 w-full md:w-100 p-8 h-75 bg-white flex flex-col", {
                                             'snap-start': index === 0,
                                             'snap-end': index === data.length - 1
                                         })}>
-                                <FontAwesomeIcon icon={faQuoteLeft} className={clsx("text-black dark:text-white w-3 h-3")} />
-                                <blockquote className="text-black dark:text-white italic text-lg px-2 py-4 overflow-y-auto max-h-[200px]">{item.content}</blockquote>
-                                <FontAwesomeIcon icon={faQuoteRight} className={clsx("text-black dark:text-white w-3 h-3")} />
-                                <p className="text-sm font-semibold mt-4 text-right text-black dark:text-white">{item.author}</p>
+                                <FontAwesomeIcon icon={faQuoteLeft} className={clsx("text-black w-3 h-3")} />
+                                <blockquote className="text-black italic text-lg px-2 py-4 overflow-y-auto max-h-55">{item.content}</blockquote>
+                                <FontAwesomeIcon icon={faQuoteRight} className={clsx("text-black w-3 h-3")} />
+                                <p className="text-sm font-semibold mt-4 text-right text-black">{item.author}</p>
                             </div>
                             ))
                     }

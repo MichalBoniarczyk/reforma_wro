@@ -17,7 +17,7 @@ export default function Navigation({ isSticky }: Props) {
     const isHomePage = pathname === HOME_PATH;
      
     return (
-        <nav className="flex space-x-6 mx-auto py-1 md:mr-8 md:ml-auto">
+        <nav className="flex space-x-6 mx-auto md:mr-8 md:ml-auto">
             {navigationItems.map((item) => {
                 const isActive = pathname === item.href;
 
@@ -26,8 +26,10 @@ export default function Navigation({ isSticky }: Props) {
                         key={item.key}
                         href={item.href}
                         aria-label={item.ariaLabel}                        
-                        className={clsx("px-3 py-1 rounded-md transition-colors duration-40 text-white text-xs hover:text-cyan-50 tracking-wide uppercase", {
-                            'font-bold pointer-events-none': isActive                        
+                        className={clsx("px-3 py-1 rounded-md transition duration-40 text-md tracking-wide uppercase", {
+                            'font-bold pointer-events-none text-green-600': isActive,
+                            'text-white': !isSticky,
+                            'text-green-100 hover:text-green-300': isSticky
                         })}
                     >
                         {t(item.key)}

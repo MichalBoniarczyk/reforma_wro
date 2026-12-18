@@ -12,24 +12,26 @@ const ContactPage = () => {
     return (
         <>
             <ContactSchema />
-            <HeaderBannerPage title={t('title')} imagePath="/images/photos/place.jpg" />
-            <section className="py-12 md:py-20 w-full md:w-[80%] mx-auto px-8 md:px-0 flex flex-col md:flex-row items-center gap-8">
-                <article>
-                    <p className="py-4 text-gray-700 dark:text-gray-300 text-md md:text-lg font-news leading-relaxed">
-                        {t('description')}
-                    </p>
-                    <ul className="space-y-2 text-lg">
-                        <li>
-                            <FontAwesomeIcon icon={faPhone} className="mr-2 text-sm" />
-                            <a href={`tel:${PHONE_NUMBER}`} className="text-black dark:text-white hover:underline semi-bold">{PHONE_NUMBER}</a>
-                        </li>
-                        <li>
-                            <FontAwesomeIcon icon={faEnvelope} className="mr-2 text-sm" />
-                            <a href={`mailto:${EMAIL_ADDRESS}`} className="text-black dark:text-white hover:underline semi-bold">{EMAIL_ADDRESS}</a>
-                        </li>
-                    </ul>                    
-                </article>
-            </section>
+            <HeaderBannerPage title={t('title')} imagePath="/images/img-5.webp" />
+            <div className="bg-green-50">
+                <section className="py-4 md:py-12 w-full md:w-[80%] mx-auto px-8 md:px-0">
+                    <article>
+                        <p className=" text-gray-700  text-md md:text-lg font-news leading-relaxed">
+                            {t('description')}
+                        </p>
+                        <ul className="space-y-2 text-lg mt-4">
+                            <li>
+                                <FontAwesomeIcon icon={faPhone} className="mr-2 text-sm text-black" />
+                                <a href={`tel:${PHONE_NUMBER}`} className="text-black hover:underline semi-bold">{PHONE_NUMBER}</a>
+                            </li>
+                            <li>
+                                <FontAwesomeIcon icon={faEnvelope} className="mr-2 text-sm text-black" />
+                                <a href={`mailto:${EMAIL_ADDRESS}`} className="text-black hover:underline semi-bold">{EMAIL_ADDRESS}</a>
+                            </li>
+                        </ul>                    
+                    </article>
+                </section>
+            </div>
             <section className="w-full md:mx-auto px-8 md:px-0 py-6 md:py-12 pt-0 bg-gray-100 dark:bg-neutral-900">
                 <div className="w-[80%] mx-auto">
                      <QandA />

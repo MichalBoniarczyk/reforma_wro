@@ -3,6 +3,9 @@ import HeaderBannerPage from "@/components/UI/HeaderPage";
 import { useTranslations } from "next-intl";
 import Image from "next/image";
 import AboutMeSchema from "./Schema";
+import BookButton from "@/components/UI/Button/Book";
+import { RESERVATION_PATH } from "@/utils/consts/paths";
+import BookContainer from "@/components/Features/BookContainer";
 
 const AboutMePage = () => {
     const t = useTranslations('aboutMePage');
@@ -10,31 +13,31 @@ const AboutMePage = () => {
     return (
         <>
             <AboutMeSchema title={t('title')} description={t('description1')} />
-            <HeaderBannerPage title={t('title')} imagePath="/images/photos/place.jpg" />
-            <section className="py-12 md:py-20 w-full md:w-[80%] mx-auto px-8 md:px-0">
-                <div className="py-4 md:py-8 mx-auto flex flex-col md:flex-row items-center gap-8"> 
-                    <Image src="/images/me/main-3.webp" alt="Masażysta Wrocław" width={620} height={820} className="" />
-                    <article>
-                        <h2 className="font-semibold text-5xl">{t('subtitle')}</h2>
-
-                    </article>
+            <HeaderBannerPage title={t('title')} imagePath="/images/img-3.webp" />
+            <section className="py-12 md:py-20 px-8 md:px-12 w-full mx-auto bg-green-50 grid grid-cols-[40%_60%] gap-4 items-center">
+                <div className="flex flex-col gap-2">
+                    <Image src="/images/img-2.webp" alt="Masażysta Wrocław" width={620} height={820} className="" />
+                    <Image src="/images/img-7.webp" alt="Masażysta Wrocław" width={620} height={820} className="" />
                 </div>
                 <article>
-                    <p className="py-4 text-gray-700 dark:text-gray-300 text-md md:text-lg font-news leading-relaxed">
+                    <h2 className="font-semibold text-4xl text-black">{t('subtitle')}</h2>
+                    <p className="py-4 text-black text-md md:text-lg font-news leading-relaxed">
                         {t('description1')}
                     </p>
-                    <p className="py-4 text-gray-700 dark:text-gray-300 text-md md:text-lg font-news leading-relaxed">
+                    <p className="py-4 text-black text-md md:text-lg font-news leading-relaxed">
                         {t('description2')}
                     </p>
-                    <p className="py-4 text-gray-700 dark:text-gray-300 text-md md:text-lg font-news leading-relaxed">
+                    <p className="py-4 text-black text-md md:text-lg font-news leading-relaxed">
                         {t('description3')}
                     </p>
-                    <p className="py-4 text-gray-700 dark:text-gray-300 text-md md:text-lg font-news leading-relaxed">
+                    <p className="py-4 text-black text-md md:text-lg font-news leading-relaxed">
                         {t('description4')}
                     </p>
                 </article>
-                </section>
+            </section>
+            <hr className="border-green-800" />
             <Opinions />
+            <BookContainer />
         </>    
     )
 }

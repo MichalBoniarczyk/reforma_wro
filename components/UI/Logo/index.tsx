@@ -5,12 +5,12 @@ const Logo = () => {
     const isMobile = useIsMobile()
 
     if (isMobile) {
-        return <Image src="/images/logo.jpg" alt="Logo" width={140} height={140} className="" priority />
+        return <Image src="/images/logo.png" alt="Logo" width={140} height={140} className="" priority />
 
     }
 
     return (
-        <Image src="/images/logo.jpg" alt="Logo" width={200} height={200} className="" priority />
+        <Image src="/images/logo.png" alt="Logo" width={200} height={200} className="" priority />
     )
 
 }

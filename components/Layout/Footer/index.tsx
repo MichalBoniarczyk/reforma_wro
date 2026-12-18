@@ -10,8 +10,8 @@ export default function Footer() {
   return (
     <footer className='px-4 py-8 lg:px-8 lg:py-16 bg-stone-950'>
       <div className="mb-8"> 
-        <h3 className="text-white mb-2 text-sm font-semibold">{t('followMe')}</h3>
-        <div className="flex gap-3">
+        <h5 className="text-white mb-1 text-xs font-semibold">{t('followMe')}</h5>
+        <div className="flex gap-2">
           <InstagramIcon size="text-4xl" />
         </div>
       </div>

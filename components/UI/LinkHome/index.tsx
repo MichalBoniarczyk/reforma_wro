@@ -31,7 +31,7 @@ const LinkHome: React.FC<Props> = ({
             case LinksStyleType.green:
                 return 'text-white bg-green-600 hover:bg-green-400';
             case LinksStyleType.red: 
-                return 'text-white bg-red-600 hover:bg-red-400';
+                return 'text-white bg-red-600 hover:bg-red-800';
             default:
                 return '';
         }
@@ -40,7 +40,7 @@ const LinkHome: React.FC<Props> = ({
 
     return (
         <div className={clsx("w-full flex justify-center items-center", wrapperStyle)}>
-            <Link href={href} target={isBlank} aria-label={arialLabel} className={clsx('px-6 py-2 rounded-xl text-sm font-semibold transition duration-600 ease-in-out uppercase flex items-center justify-center gap-2', style)}>
+            <Link href={href} target={isBlank} aria-label={arialLabel} className={clsx('px-8 py-3 rounded-xl text-xl font-semibold transition duration-600 ease-in-out uppercase flex items-center justify-center gap-2 tracking-wide', style)}>
                 {children}
             </Link>
         </div>
